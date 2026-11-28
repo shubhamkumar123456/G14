@@ -11,7 +11,7 @@ function Home() {
     {id:3 , expenseName:"Zoo" , price:700 , date:"14-08-26"},
     {id:4 , expenseName:"mobile recharge" , price:600 , date:"30-08-26"},
   ]
-  let x = 10
+  
   return (
     <div>
       {/* <h1>THis is Home Page</h1> */}

@@ -7,8 +7,8 @@ export const authSlice = createSlice({
     user:{}
   },
   reducers: {
-    increment: state => {
-      state.value += 1
+    loginUser: (state,action) => {
+      state.login = true;
     },
     decrement: state => {
       state.value -= 1
@@ -19,6 +19,6 @@ export const authSlice = createSlice({
   }
 })
 
-export const { increment, decrement, incrementByAmount } = authSlice.actions
+export const { loginUser, decrement, incrementByAmount } = authSlice.actions
 
 export default authSlice.reducer

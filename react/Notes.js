@@ -44,3 +44,10 @@
 
 
 
+// React memo --> by default , when a parent component  re-renders, all its child component re-render too. so wrapping a component inside react memo tells react to skip re-rendering it unless its props are different(changing).
+        // React memo caches an entire component so it only re-render if its props change.
+
+// useMemo hook-->
+
+// lazy loading -->
+
