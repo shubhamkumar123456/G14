@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import { describe, expect, test } from "vitest";
 import Home from "./Home";
 
@@ -32,9 +32,18 @@ describe('expense app testing',()=>{
 
     test('should display 4 initial expenses', ()=>{
             render(<Home/>);
-            let rows = screen.getAllByRole('row');  //[]
-            expect(rows.length).toBe(5);
+            // let rows = screen.getAllByRole('row');  //[]
+            // expect(rows.length).toBe(5);
+
+            let table = document.getElementById('table1');
+            let allrows = within(table).getAllByRole('row')
+            expect(allrows.length).toBe(5)
     })
+
+    
+    
+
+
 
 
 })
